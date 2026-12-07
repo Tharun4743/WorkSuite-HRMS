@@ -5,7 +5,7 @@
 ### *React 19 + Express 5 Monorepo HRMS with Brevo 2-Step OTP Auth, Leave Approval Workflows & Vector PDF Payslips*
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-worksuite--hrms-000000?style=for-the-badge&logo=render&logoColor=white)](https://worksuite-hrms.onrender.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Tharun4743%2Fodoohackathon-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tharun4743/odoohackathon)
+[![GitHub](https://img.shields.io/badge/GitHub-Tharun4743%2FWorkSuite--HRMS-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tharun4743/WorkSuite-HRMS)
 [![React](https://img.shields.io/badge/React-19.2-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
 [![Express](https://img.shields.io/badge/Express-5.2-339933?style=for-the-badge&logo=express&logoColor=white)](https://expressjs.com/)
 [![PostgreSQL](https://img.shields.io/badge/Database-PostgreSQL_(Supabase)-316192?style=for-the-badge&logo=postgresql&logoColor=white)](dayflow/database/schema.sql)
@@ -210,6 +210,6 @@ cd ../server && npm run build && npm start
 <!-- =========================================================================
    SEO & RECRUITER METADATA
    Project: Work Suite HRMS (Dayflow)
-   Canonical URL: https://github.com/Tharun4743/odoohackathon
+   Canonical URL: https://github.com/Tharun4743/WorkSuite-HRMS
    Lead Architect: Tharunkumar K (Tharun4743)
 ========================================================================= -->

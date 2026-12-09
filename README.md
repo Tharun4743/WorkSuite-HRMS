@@ -64,22 +64,22 @@ Growing organizations and hackathon engineering teams frequently struggle to coo
 
 ```mermaid
 graph TD
-    subgraph Client ["React 19 + Vite 8 + Tailwind v4 (`dayflow/client/`)"]
+    subgraph Client ["React 19 + Vite 8 + Tailwind v4 (dayflow/client/)"]
         AuthUI["Login / Brevo OTP Signup / Password Reset"]
-        EmpUI["Employee Views (`/dashboard`, `/attendance`, `/leave`, `/payroll`)"]
-        HRUI["HR & Admin Views (`/employees`, `/analytics`, `/reports`)"]
-        ChartsPDF["Recharts Dashboards + `jsPDF` Payslip Generator"]
+        EmpUI["Employee Views (/dashboard, /attendance, /leave, /payroll)"]
+        HRUI["HR & Admin Views (/employees, /analytics, /reports)"]
+        ChartsPDF["Recharts Dashboards + jsPDF Payslip Generator"]
     end
 
-    subgraph Server ["Express 5.2 API & Static Host (`dayflow/server/src/server.ts`, `:5000`)"]
-        Security["JWT + `bcryptjs` + `helmet` + `zod` + `express-rate-limit`"]
-        Modules["Routes: `/auth`, `/employees`, `/attendance`, `/leave`, `/payroll`, `/notifications`, `/analytics`, `/announcements`"]
-        Mailer["Brevo HTTPS v3 API (`mailer.ts` + Nodemailer Fallback)"]
-        CDN["Cloudinary v2 (`multer ^2.2.0` Avatars & Documents)"]
+    subgraph Server ["Express 5.2 API & Static Host (dayflow/server/src/server.ts, :5000)"]
+        Security["JWT + bcryptjs + helmet + zod + express-rate-limit"]
+        Modules["Routes: /auth, /employees, /attendance, /leave, /payroll, /notifications, /analytics, /announcements"]
+        Mailer["Brevo HTTPS v3 API (mailer.ts + Nodemailer Fallback)"]
+        CDN["Cloudinary v2 (multer ^2.2.0 Avatars & Documents)"]
     end
 
-    subgraph Database ["PostgreSQL (`dayflow/database/schema.sql`)"]
-        PG[("PostgreSQL Pool (`pg ^8.23.0`) — 10 Core Tables")]
+    subgraph Database ["PostgreSQL (dayflow/database/schema.sql)"]
+        PG[("PostgreSQL Pool (pg ^8.23.0) — 10 Core Tables")]
     end
 
     AuthUI --> Security
@@ -108,9 +108,9 @@ graph TD
 
 ```mermaid
 flowchart LR
-    Signup["1. Register + Brevo 6-Digit Email OTP"] --> Approve["2. HR/Admin Approval (`POST /approve-registration`)"]
+    Signup["1. Register + Brevo 6-Digit Email OTP"] --> Approve["2. HR/Admin Approval (POST /approve-registration)"]
     Approve --> Daily["3. Daily Check-In / Breaks / Leave Requests"]
-    Daily --> Payroll["4. Generate Payroll & Export `jsPDF` Slip"]
+    Daily --> Payroll["4. Generate Payroll & Export jsPDF Slip"]
 ```
 
 ### ⚡ Quickstart & Local Setup:

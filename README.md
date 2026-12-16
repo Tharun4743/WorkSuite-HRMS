@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 # 🏢 Work Suite HRMS (Dayflow)
 
